@@ -1,0 +1,2 @@
+# ecc-enabled-sram-with-axi-4-lite-interface-
+This project designs an AXI4-Lite based SoC memory subsystem integrated with ECC-enabled SRAM. AXI4-Lite provides a lightweight memory-mapped interface for read &amp; write operations. ECC logic ensures data reliability by correcting single-bit errors &amp; detecting double-bit errors. The design is implemented in Verilog HDL &amp; verified through simulation.
